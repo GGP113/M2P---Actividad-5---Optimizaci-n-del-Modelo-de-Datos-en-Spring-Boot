@@ -1,0 +1,25 @@
+package com.gestion.proyectos.sistema_proyectos.model.embeddable;
+
+import jakarta.persistence.Embeddable;
+import lombok.AllArgsConstructor;
+
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Embeddable
+@Getter
+@Setter
+
+@NoArgsConstructor
+@AllArgsConstructor
+
+
+public class ContactoCliente {
+
+     private String nombreRepresentante;
+    private String emailContacto;
+    private String telefono;
+
+}
+
